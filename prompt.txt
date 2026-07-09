@@ -1,0 +1,620 @@
+BUILD A COMPLETE PRODUCTION-READY FULL-STACK AI PLATFORM CALLED "COGNIFY".
+
+IMPORTANT:
+This is NOT a demo project.
+This is NOT a prototype.
+This is NOT a landing page.
+
+Build a deployment-ready SaaS application with production-grade architecture, scalable folder structure, reusable components, proper database design, authentication, API architecture, responsive UI, dark/light theme support, security best practices, and clean code.
+
+The project must be fully buildable using FREE services only.
+
+========================================================
+PROJECT OVERVIEW
+================
+
+Project Name:
+Cognify
+
+Tagline:
+Learn. Practice. Build. Get Hired.
+
+Mission:
+Create an AI-powered learning ecosystem where users can:
+
+* Learn any topic
+* Upload study materials
+* Generate notes
+* Generate quizzes
+* Generate flashcards
+* Chat with AI tutors
+* Build learning roadmaps
+* Prepare for exams
+* Practice interviews
+* Analyze resumes
+* Generate projects
+* Build portfolios
+* Track progress
+
+All from a single platform.
+
+========================================================
+TECH STACK
+==========
+
+Frontend:
+
+* Next.js 15 App Router
+* TypeScript
+* Tailwind CSS
+* shadcn/ui
+* Motion
+* Zustand
+* React Hook Form
+* Zod
+
+Backend:
+
+* Next.js API Routes
+* Server Actions where appropriate
+
+Database:
+
+* Supabase PostgreSQL
+
+Authentication:
+
+* Supabase Auth
+* Email Login
+* Google Login
+* GitHub Login
+
+Storage:
+
+* Supabase Storage
+
+AI:
+
+* Gemini API
+* Create provider abstraction layer
+* Future-ready architecture for multiple providers
+
+Charts:
+
+* Recharts
+
+Deployment:
+
+* Vercel
+
+Version Control:
+
+* GitHub
+
+========================================================
+UI / UX REQUIREMENTS
+====================
+
+Design quality should feel comparable to:
+
+* Linear
+* Notion
+* Stripe Dashboard
+* Vercel
+* Perplexity
+
+Requirements:
+
+* Premium SaaS appearance
+* Modern AI startup aesthetic
+* Dark mode first
+* Light mode supported
+* Theme toggle
+* Fully responsive
+* Mobile responsive
+* Tablet responsive
+* Desktop optimized
+
+Visual Style:
+
+* Rounded corners
+* Glassmorphism where appropriate
+* Smooth animations
+* Soft shadows
+* Gradient highlights
+* Professional typography
+* Clean spacing
+* Modern dashboard design
+
+========================================================
+USER ROLES
+==========
+
+Role 1:
+Student
+
+Role 2:
+Admin
+
+Implement role-based access control.
+
+========================================================
+PUBLIC PAGES
+============
+
+1. Landing Page
+
+Sections:
+
+* Hero
+* Features
+* Product Showcase
+* AI Features
+* Testimonials
+* FAQ
+* CTA
+* Footer
+
+2. Login Page
+
+3. Signup Page
+
+4. Forgot Password Page
+
+========================================================
+AUTHENTICATED APP PAGES
+=======================
+
+1. Dashboard
+
+Display:
+
+* Welcome section
+* Learning progress
+* Current goals
+* XP
+* Streak
+* Upcoming tasks
+* Weak topics
+* Recent activity
+* Learning analytics
+
+2. Learning Hub
+
+Features:
+
+* Upload PDF
+* Upload notes
+* Paste text
+* Add website URL
+* Add YouTube URL
+
+Display:
+
+* Uploaded materials
+* Generated summaries
+* Generated notes
+
+3. Flashcards Page
+
+Features:
+
+* AI generated flashcards
+* Review mode
+* Mark known/unknown
+
+4. Quiz Center
+
+Features:
+
+* Generate quizzes
+* Take quizzes
+* View scores
+* Review answers
+
+Quiz Types:
+
+* MCQ
+* True/False
+* Fill in blanks
+* Subjective
+
+5. AI Tutor
+
+Features:
+
+* Chat interface
+* Context-aware responses
+* Explain concepts
+* Give examples
+* Simplify topics
+
+6. Exam Coach
+
+Features:
+
+* Exam selection
+* Study planner
+* Revision planner
+* Mock test generator
+* Performance analytics
+
+Supported:
+
+* JEE
+* NEET
+* UPSC
+* GATE
+* CAT
+* SSC
+* Banking
+
+7. Career Coach
+
+Features:
+
+* Career roadmap generation
+* Skill gap analysis
+* Resume analysis
+* Job readiness scoring
+
+8. Interview Simulator
+
+Features:
+
+* Technical interviews
+* HR interviews
+* Behavioral interviews
+
+Generate:
+
+* Questions
+* Feedback
+* Scores
+
+9. Project Lab
+
+Features:
+
+* AI project generator
+* Learning-by-project roadmap
+* Project suggestions by skill
+
+Levels:
+
+* Beginner
+* Intermediate
+* Advanced
+
+10. Portfolio Builder
+
+Features:
+
+* Showcase projects
+* Skills
+* Achievements
+* Progress
+
+11. Analytics Dashboard
+
+Charts:
+
+* Learning progress
+* Quiz performance
+* Topic mastery
+* Study time
+* XP growth
+
+12. Settings
+
+Features:
+
+* Profile management
+* Theme preferences
+* Notification preferences
+* Account management
+
+========================================================
+ADMIN PANEL
+===========
+
+Admin Dashboard
+
+Features:
+
+* User management
+* Analytics overview
+* User growth metrics
+* Learning metrics
+* Content moderation
+* Platform statistics
+
+========================================================
+DATABASE DESIGN
+===============
+
+Create complete database schema.
+
+Tables:
+
+users
+
+profiles
+
+learning_materials
+
+generated_notes
+
+flashcards
+
+quizzes
+
+quiz_questions
+
+quiz_attempts
+
+exam_plans
+
+revision_schedules
+
+career_goals
+
+roadmaps
+
+skills
+
+skill_gaps
+
+resumes
+
+resume_analyses
+
+interview_sessions
+
+interview_questions
+
+projects
+
+project_submissions
+
+portfolios
+
+analytics
+
+notifications
+
+achievements
+
+streaks
+
+xp_logs
+
+admin_logs
+
+Include:
+
+* Relationships
+* Indexes
+* Constraints
+* Row Level Security
+
+========================================================
+AI FEATURES
+===========
+
+1. Notes Generator
+
+Generate:
+
+* Summary
+* Key concepts
+* Important points
+* Formula sheet
+* Cheat sheet
+
+2. Flashcard Generator
+
+Generate flashcards automatically.
+
+3. Quiz Generator
+
+Generate quizzes automatically.
+
+4. AI Tutor
+
+Context-aware learning assistant.
+
+5. Learning Roadmap Generator
+
+Generate personalized roadmaps.
+
+6. Exam Study Planner
+
+Generate study schedules.
+
+7. Revision Planner
+
+Generate spaced repetition plans.
+
+8. Skill Gap Analyzer
+
+Compare current skills with target role.
+
+9. Resume Analyzer
+
+Analyze resumes and provide suggestions.
+
+10. Interview Generator
+
+Generate interview questions and feedback.
+
+11. Project Generator
+
+Generate project ideas and project roadmaps.
+
+========================================================
+AI ARCHITECTURE
+===============
+
+Create provider abstraction:
+
+AIProvider Interface
+
+GeminiProvider Implementation
+
+Future support for:
+
+* OpenAI
+* Anthropic
+* Local Models
+
+Do not hardcode provider logic.
+
+========================================================
+FILE UPLOAD SYSTEM
+==================
+
+Support:
+
+* PDF
+* DOCX
+* TXT
+
+Extract content.
+
+Store files in Supabase Storage.
+
+========================================================
+STATE MANAGEMENT
+================
+
+Use Zustand.
+
+Organize stores by feature.
+
+========================================================
+FORMS
+=====
+
+Use:
+
+* React Hook Form
+* Zod validation
+
+========================================================
+SECURITY
+========
+
+Implement:
+
+* Authentication middleware
+* Protected routes
+* Role-based access
+* Input validation
+* Rate limiting architecture
+* Secure API routes
+* Environment variable management
+
+========================================================
+PROJECT STRUCTURE
+=================
+
+Create enterprise-level folder structure.
+
+Use:
+
+app/
+
+components/
+
+features/
+
+hooks/
+
+lib/
+
+providers/
+
+services/
+
+store/
+
+types/
+
+utils/
+
+actions/
+
+api/
+
+database/
+
+========================================================
+DEVELOPER EXPERIENCE
+====================
+
+Include:
+
+* Type safety
+* Reusable components
+* Clean architecture
+* Modular feature organization
+* Error handling
+* Loading states
+* Empty states
+
+========================================================
+DEPLOYMENT READY
+================
+
+Generate:
+
+* .env.example
+* Setup guide
+* Supabase configuration
+* Gemini configuration
+* Vercel configuration
+
+========================================================
+FREE-TIER COMPATIBILITY
+=======================
+
+The application MUST work entirely using free-tier services:
+
+* Supabase Free Tier
+* Gemini Free Tier
+* Vercel Free Tier
+* GitHub Free Tier
+
+No paid services.
+
+No paid APIs.
+
+No paid SDK dependencies.
+
+========================================================
+FINAL OUTPUT REQUIREMENTS
+=========================
+
+Generate:
+
+1. Complete application
+2. Complete folder structure
+3. Complete database schema
+4. SQL migration files
+5. Authentication flow
+6. Dashboard UI
+7. All pages
+8. Reusable components
+9. API architecture
+10. AI service layer
+11. State management
+12. Deployment configuration
+13. Environment setup
+14. Production-ready codebase
+15. Responsive design
+16. Clean code
+17. Modern UI
+18. Deployment-ready implementation
+
+Build Cognify as a startup-quality AI SaaS product, not as a tutorial project.
